@@ -73,4 +73,4 @@ iPhone 안내는 [iPhone에서 시청](/ko/docs/jellyfin/watch-on-iphone/)을, �
 ### 웹에서는 되는데 앱에서는 안 됨
 
 - 저장된 서버를 삭제한 뒤 `jfapp.xyz`로 다시 추가하세요.
-- 스토어 또는 [jellyfin.org/downloads](https://jellyfin.org/downloads)에서 Jellyfin 앱을 최신 버전으로 업데이트하세요.
+- 스토어 또는 [다운로드](/Downloads/) 페이지에서 [Moonfin](https://moonfin.io/)을 최신 버전으로 업데이트하세요.

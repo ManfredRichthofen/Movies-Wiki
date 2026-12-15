@@ -73,4 +73,4 @@ See [Watch on iPhone](/docs/jellyfin/watch-on-iphone/) for the iPhone walkthroug
 ### Account works on web but not in the app
 
 - Remove the saved server and add it again with `jfapp.xyz`.
-- Update the Jellyfin app to the latest version from the store or [jellyfin.org/downloads](https://jellyfin.org/downloads).
+- Update [Moonfin](https://moonfin.io/) to the latest version from the store or the [Downloads](/Downloads/) page.
